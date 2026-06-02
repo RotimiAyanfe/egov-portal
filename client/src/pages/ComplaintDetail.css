@@ -1,0 +1,32 @@
+.detail-breadcrumb { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+.detail-breadcrumb a { color: var(--teal); }
+.detail-breadcrumb span { color: var(--text-muted); }
+.detail-id { font-family: var(--font-display); font-size: 0.8rem; color: var(--teal); letter-spacing: 0.05em; margin-bottom: 0.4rem; }
+.detail-layout { display: grid; grid-template-columns: 1fr 300px; gap: 1.5rem; align-items: start; }
+.detail-main { min-width: 0; }
+.detail-sidebar { display: flex; flex-direction: column; }
+
+.info-chip { display: flex; align-items: center; gap: 0.5rem; background: var(--surface-raised); border-radius: var(--radius-sm); padding: 0.5rem 0.75rem; font-size: 0.88rem; color: var(--text-secondary); margin-top: 0.5rem; }
+
+.comments-list { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.5rem; }
+.comment-card { background: var(--surface-raised); border-radius: var(--radius-sm); padding: 1rem; border-left: 3px solid var(--teal); }
+.comment-head { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; }
+.comment-author { font-size: 0.88rem; font-weight: 600; }
+.comment-body { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
+
+.status-btn-group { display: flex; flex-direction: column; gap: 0.4rem; }
+.status-btn { background: transparent; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.5rem; cursor: pointer; text-align: left; transition: all var(--transition); }
+.status-btn:hover { border-color: var(--border-bright); background: var(--surface-raised); }
+.status-btn.active { border-color: var(--teal); background: rgba(0,201,167,0.05); }
+
+.info-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.info-row { display: flex; align-items: center; gap: 0.5rem; font-size: 0.88rem; color: var(--text-secondary); }
+.info-row-key { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+.info-row-key:last-child { border-bottom: none; }
+.info-row-key span:first-child { color: var(--text-muted); }
+.info-row-key span:last-child { color: var(--text-primary); text-align: right; }
+
+@media (max-width: 900px) {
+  .detail-layout { grid-template-columns: 1fr; }
+  .detail-sidebar { order: -1; }
+}

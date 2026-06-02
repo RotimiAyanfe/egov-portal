@@ -1,0 +1,51 @@
+.track-search-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1.5rem; }
+.type-toggle { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+.toggle-btn { flex: 1; padding: 0.6rem; background: var(--navy); border: 1.5px solid var(--border); color: var(--text-secondary); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.88rem; cursor: pointer; transition: all var(--transition); }
+.toggle-btn.active { border-color: var(--teal); background: rgba(0,201,167,0.08); color: var(--teal); }
+.search-row { display: flex; gap: 0.75rem; }
+.search-row input { flex: 1; }
+
+.track-result { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.result-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; padding: 1.5rem; border-bottom: 1px solid var(--border); }
+.result-id { font-size: 0.8rem; color: var(--teal); font-family: var(--font-display); font-weight: 600; letter-spacing: 0.05em; margin-bottom: 0.3rem; }
+.result-title { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; }
+
+.progress-steps { display: flex; align-items: center; padding: 1.5rem; gap: 0; border-bottom: 1px solid var(--border); overflow-x: auto; }
+.progress-step { display: flex; align-items: center; flex-shrink: 0; }
+.step-dot { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; background: var(--surface-raised); color: var(--text-muted); border: 2px solid var(--border); transition: all var(--transition); flex-shrink: 0; }
+.progress-step.done .step-dot, .progress-step.current .step-dot { background: var(--teal); color: var(--navy); border-color: var(--teal); }
+.step-text { font-size: 0.78rem; color: var(--text-muted); margin-left: 0.5rem; white-space: nowrap; }
+.progress-step.done .step-text, .progress-step.current .step-text { color: var(--teal); }
+.step-line { flex: 1; height: 2px; background: var(--border); margin: 0 0.5rem; min-width: 30px; }
+.progress-step.done + .progress-step .step-line { background: var(--teal); }
+
+.result-details { padding: 1.5rem; border-bottom: 1px solid var(--border); display: flex; flex-direction: column; gap: 0.75rem; }
+.detail-row { display: flex; align-items: center; gap: 1rem; }
+.detail-key { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); min-width: 110px; }
+.detail-val { font-size: 0.9rem; color: var(--text-primary); }
+
+.result-description { padding: 1.5rem; border-bottom: 1px solid var(--border); }
+.result-description p { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; }
+
+.result-comments { padding: 1.5rem; }
+.comments-title { font-family: var(--font-display); font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--teal); margin-bottom: 1rem; }
+.comment-item { background: var(--surface-raised); border-radius: var(--radius-sm); padding: 1rem; margin-bottom: 0.75rem; border-left: 3px solid var(--teal); }
+.comment-meta { display: flex; gap: 1rem; align-items: center; margin-bottom: 0.4rem; }
+.comment-author { font-size: 0.85rem; font-weight: 600; color: var(--text-primary); }
+.comment-time { font-size: 0.78rem; color: var(--text-muted); }
+.comment-text { font-size: 0.88rem; color: var(--text-secondary); }
+
+.result-attachments { padding: 1.5rem; border-bottom: 1px solid var(--border); }
+.result-attachments .detail-key { margin-bottom: 0.75rem; }
+.attachments-list { display: flex; flex-direction: column; gap: 0.4rem; }
+.attachment-link {
+  display: flex; align-items: center; gap: 0.5rem;
+  background: var(--surface-raised);
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  color: var(--teal);
+  border: 1px solid var(--border);
+  transition: border-color var(--transition);
+}
+.attachment-link:hover { border-color: var(--border-bright); }

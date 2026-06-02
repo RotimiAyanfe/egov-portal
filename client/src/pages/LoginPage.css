@@ -1,0 +1,47 @@
+.login-page {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  position: relative; padding: 2rem;
+}
+.login-bg {
+  position: fixed; inset: 0;
+  background: radial-gradient(ellipse 60% 60% at 30% 40%, rgba(0,201,167,0.06) 0%, transparent 60%),
+              radial-gradient(ellipse 50% 50% at 70% 70%, rgba(245,183,49,0.04) 0%, transparent 60%),
+              var(--navy);
+  z-index: 0;
+}
+.login-home-link { position: fixed; top: 1.5rem; left: 2rem; color: var(--text-muted); font-size: 0.88rem; z-index: 1; transition: color var(--transition); }
+.login-home-link:hover { color: var(--teal); }
+.login-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  width: 100%; max-width: 420px;
+  position: relative; z-index: 1;
+  box-shadow: var(--shadow-lg);
+}
+.login-logo { font-size: 2.5rem; text-align: center; margin-bottom: 1rem; }
+.login-title { text-align: center; font-size: 1.6rem; margin-bottom: 0.4rem; }
+.login-subtitle { text-align: center; color: var(--text-muted); font-size: 0.88rem; margin-bottom: 2rem; }
+
+/* Login tabs */
+.login-tabs { display: flex; gap: 0; background: var(--surface-raised); border-radius: var(--radius-sm); padding: 3px; margin-bottom: 1rem; }
+.login-tab { flex: 1; padding: 0.5rem; background: none; border: none; border-radius: calc(var(--radius-sm) - 2px); color: var(--text-muted); font-family: var(--font-body); font-size: 0.88rem; cursor: pointer; transition: all var(--transition); }
+.login-tab.active { background: var(--surface); color: var(--text-primary); box-shadow: 0 1px 4px rgba(0,0,0,0.2); }
+
+.demo-creds { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+.demo-title { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); text-align: center; margin-bottom: 0.75rem; }
+.demo-row { display: flex; gap: 0.75rem; }
+.demo-item {
+  flex: 1; padding: 0.75rem;
+  background: var(--surface-raised);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer; text-align: center;
+  transition: all var(--transition);
+}
+.demo-item:hover { border-color: var(--border-bright); background: var(--surface-hover); }
+.demo-role { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--teal); margin-bottom: 0.25rem; }
+.demo-email { font-size: 0.8rem; color: var(--text-primary); }
+.demo-pass { font-size: 0.78rem; color: var(--text-muted); }
